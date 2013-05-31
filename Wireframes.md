@@ -1,11 +1,21 @@
 **Rough Drafts for Resources and Resources > Article Pages**
 
-[Imgur gallery](http://imgur.com/a/0LI2D)
+[Imgur gallery](http://imgur.com/a/axqYw)
 
 ***
 
+
+**Wire frame for Project Page**
+![Resources Page](http://i.imgur.com/VdB8kch.png)
+
+
+
+***
+
+
+
 **Wire frame for Resources Landing Page**
-![Resources Page](http://i.imgur.com/WOSW13w.png)
+![Resources Page](http://i.imgur.com/6IAm8Bd.png)
 
 
 
@@ -14,4 +24,4 @@
 
 
 **Wire frame for Resources > Article Page**
-![Article Page](http://i.imgur.com/K9ayTu4.png)
+![Article Page](http://i.imgur.com/oqbsz0I.png)
