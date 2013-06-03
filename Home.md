@@ -1,7 +1,14 @@
 Welcome to the UASDrupal wiki!
 
-## Requirements ##
+### Requirements ###
 
+##### Planning #####
 * [Navigation Architecture](wiki/Navigation-Architecture)
 * [Art Direction](wiki/Art-Direction---Design-Proposal)
 * [Whiteboard Sessions](wiki/Whiteboarding-sessions)
+
+##### Pages #####
+
+* [Project Page](wiki/Project-Page)
+* [Article Page](wiki/Article-Page)
+* [Resources Dashboard](wiki/Resources-Dashboard)
