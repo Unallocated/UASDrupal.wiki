@@ -40,7 +40,7 @@ Block provided by the ![UAS Checkin module](wiki/UAS-checkin-module) to demonstr
 
 **Project Gallery**  
 *Sidebar Right*
-
+Use Views Slideshow block on project images. Add multiple images to the Project for primary image set. Users can also add galleries, which will be not be directly added as part of the project definition. 
 
 **Project Members**  
 *Sidebar Right*  
