@@ -36,7 +36,7 @@ Rules set that relates most recent group activity to update if no regular activi
 Related content is all project documentation, articles, tutorials, photo galleries, etc, created within the realm of the project, by project (Organic Group) members. Should be created with views.
 
 **Space Status**
-Block provided by the ![UAS Checkin module](wiki/UAS-checkin-module) to demonstrate whether the space is open or closed.
+Block provided by the [UAS Checkin module](wiki/UAS-checkin-module) to demonstrate whether the space is open or closed.
 
 **Project Gallery**  
 *Sidebar Right*
