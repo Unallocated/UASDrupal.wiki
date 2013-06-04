@@ -39,7 +39,7 @@ Related content is all project documentation, articles, tutorials, photo galleri
 Block provided by the [UAS Checkin module](wiki/UAS-checkin-module) to demonstrate whether the space is open or closed.
 
 **Project Gallery**  
-*Sidebar Right*
+*Sidebar Right*  
 Use Views Slideshow block on project images. Add multiple images to the Project for primary image set. Users can also add galleries, which will be not be directly added as part of the project definition. 
 
 **Project Members**  
