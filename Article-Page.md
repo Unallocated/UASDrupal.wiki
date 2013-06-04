@@ -1,5 +1,8 @@
 ![Article Page](http://i.imgur.com/oqbsz0I.png)
 
+**Subnav Block**  
+_Left Sidebar_  
+Links in the main navigation relative to the nested menu structure. Will use Menu Block module.
 
 **Article Block**  
 _Center Main content Area_  
