@@ -35,6 +35,13 @@ Rules set that relates most recent group activity to update if no regular activi
 *Center Content*  
 Related content is all project documentation, articles, tutorials, photo galleries, etc, created within the realm of the project, by project (Organic Group) members. Should be created with views.
 
-**Project Members**
+**Space Status**
+Block provided by the ![UAS Checkin module](wiki/UAS-checkin-module) to demonstrate whether the space is open or closed.
+
+**Project Gallery**  
 *Sidebar Right*
-Lists all members that have signed up for the project, and their roles within the project.
+
+
+**Project Members**  
+*Sidebar Right*  
+Lists all members that have signed up for the project, and their roles within the project. Start with Project Owner, then deputized project members, followed by all other project members. 
