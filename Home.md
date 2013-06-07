@@ -1,7 +1,6 @@
 Welcome to the UASDrupal wiki!
 
 ### Requirements ###
-
 ##### Planning #####
 * [Navigation Architecture](wiki/Navigation-Architecture)
 * [Art Direction](wiki/Art-Direction---Design-Proposal)
@@ -12,3 +11,6 @@ Welcome to the UASDrupal wiki!
 * [Project Page](wiki/Project-Page)
 * [Article Page](wiki/Article-Page)
 * [Resources Dashboard](wiki/Resources-Dashboard)
+
+##### Support Files #####
+[Boiler Plate Wireframe](https://docs.google.com/file/d/0B7FsmS1RrTKESzVHRlBIMnFialE/edit?usp=sharing)
