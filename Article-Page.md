@@ -6,7 +6,7 @@ Links in the main navigation relative to the nested menu structure. Will use Men
 
 **Article Block**  
 _Center Main content Area_  
-The article is displayed at the top of the main content area and contains all information relevant to the article (Title, Author, Date, Media (Picture), text content)
+The article is displayed at the top of the main content area and contains all information relevant to the article (Title, Author, Date, Media (Picture), text content). A row of comma separated tags along the bottom of the block.
 
 **Comments Block**  
 _Center Main Content Area_  
