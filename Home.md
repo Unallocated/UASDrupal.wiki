@@ -13,4 +13,4 @@ Welcome to the UASDrupal wiki!
 * [Resources Dashboard](wiki/Resources-Dashboard)
 
 ##### Support Files #####
-[Boiler Plate Wireframe](https://docs.google.com/file/d/0B7FsmS1RrTKESzVHRlBIMnFialE/edit?usp=sharing)
+Boiler Plate Wireframe - Pencil template [header-footer-template.ep](https://docs.google.com/file/d/0B7FsmS1RrTKESzVHRlBIMnFialE/edit?usp=sharing)
