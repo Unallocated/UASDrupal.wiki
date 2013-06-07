@@ -44,4 +44,4 @@ Use Views Slideshow block on project images. Add multiple images to the Project 
 
 **Project Members**  
 *Sidebar Right*  
-Lists all members that have signed up for the project, and their roles within the project. Start with Project Owner, then deputized project members, followed by all other project members. 
+Lists all members that have signed up for the project, and their roles within the project. Start with Project Owner, then deputized project members, followed by all other project members. Note: Each project has one Owner and only one Owner.
