@@ -5,7 +5,7 @@
 Links in the main navigation relative to the nested menu structure. Will use Menu Block module.
 
 **Discussions Tab**  
-*Center Content*
+*Center Content*  
 File comments and discussions related to all group activity.
 
 **Project Profile**  
