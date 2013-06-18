@@ -4,3 +4,5 @@ Subnav Block
 Left Sidebar
 Links in the main navigation relative to the nested menu structure. Will use Menu Block module.
 
+Space Status Block provided by the UAS Checkin module to demonstrate whether the space is open or closed.
+
