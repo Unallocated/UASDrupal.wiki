@@ -22,3 +22,5 @@ Every Page Footer
 • Email Address
 
 Social menu is used for listing icons like twitter, Facebook, google plus etc. 
+
+Communication menu- Irc, Contact, etc. 
