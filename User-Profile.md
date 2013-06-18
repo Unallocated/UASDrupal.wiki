@@ -20,3 +20,5 @@ Every Page Footer
 • Full Address
 • Phone Number
 • Email Address
+
+Social menu is used for listing icons like twitter, Facebook, google plus etc. 
