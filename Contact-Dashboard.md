@@ -5,3 +5,5 @@ Subnav Block Left Sidebar Links in the main navigation relative to the nested me
 Social media buttons twitter, Facebook, google plus etc.
 
 Every Page Footer • Share This • © 2013 Unallocated Space • About Us • Media Info • Dues / Recurring Donations • Name • Full Address • Phone Number • Email Address
+
+Right sidebar will list irc, meetup and other ways of communicating across the space. 
