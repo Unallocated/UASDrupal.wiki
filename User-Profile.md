@@ -8,6 +8,11 @@ Space Status Block provided by the UAS Checkin module to demonstrate whether the
 
 List of people at the space shows people who have checked in to the space from the barcode reader. 
 
+User Profile displays information about a particular user. This includes skills, projects, interests, content. 
+
+User picture is the picture of the user and the contact button lets other users contact a user they are viewing. 
+Edit page under User picture lets you edit your information. 
+
 Every Page Footer
 • Share This
 • © 2013 Unallocated Space • About Us • Media Info • Dues / Recurring Donations
