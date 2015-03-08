@@ -25,7 +25,7 @@ The following Services have endpoints than be accessed and used by the end user.
 
 ## Client Snippets
 
-def build_request(url, method='GET'):
+    def build_request(url, method='GET'):
 
     params = {
         'oauth_version': "1.0",
