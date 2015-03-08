@@ -2,7 +2,7 @@
 
 The following Services have endpoints than be accessed and used by the end user. These end points and their purposes are as follows:
 
-### Resources
+## Resources
 
 **Node**
 * **CRUD Operations**
@@ -22,3 +22,26 @@ The following Services have endpoints than be accessed and used by the end user.
 * **Actions**
 * Login—logins the user in for a new session.
 * Token—find and returns the CRSF token for the current session.
+
+## Client Snippets
+
+def build_request(url, method='GET'):
+
+    params = {
+        'oauth_version': "1.0",
+        'oauth_nonce': oauth2.generate_nonce(),
+        'oauth_timestamp': int(time.time())
+    }
+
+    consumer = oauth2.Consumer(key=key,secret=secret)
+    params['oauth_consumer_key'] = consumer.key
+
+
+    req = oauth2.Request(method=method, url=url, parameters=params)
+    signature_method = oauth2.SignatureMethod_HMAC_SHA1()
+    req.sign_request(signature_method, consumer, None)
+    return req
+
+
+request = build_request(url)
+print urllib2.urlopen(request.to_url()).readlines()
