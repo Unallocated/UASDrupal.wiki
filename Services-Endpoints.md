@@ -25,6 +25,36 @@ The following Services have endpoints than be accessed and used by the end user.
 
 ## Client Snippets
 
+### PHP
+
+```
+$domain = "https://app1.unallocatedspace.org/";
+
+$consumer_key = "xxxxxxxxx";
+$secret = "xxxxxxxxx";
+
+
+try {
+    $oauth = new OAuth($consumer_key, $secret, OAUTH_SIG_METHOD_HMACSHA1, OAUTH_AUTH_TYPE_URI);
+
+    $oauth->fetch($domain.'api/v1/node/31.json');
+
+    $data = $oauth->getLastResponse();
+
+    $data = json_decode($data);
+
+    print '<pre>'.print_r($data, TRUE).'</pre>';
+
+
+} catch(OAuthException $E) {
+
+    print '<pre>'.print_r($E, TRUE).'</pre>';
+        echo "Response: ". $E->lastResponse . "\n";
+}
+```
+
+### Pyhton
+
 ```
     params = {
 
