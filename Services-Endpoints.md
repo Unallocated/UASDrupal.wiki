@@ -36,12 +36,10 @@ def build_request(url, method='GET'):
     consumer = oauth2.Consumer(key=key,secret=secret)
     params['oauth_consumer_key'] = consumer.key
 
-
     req = oauth2.Request(method=method, url=url, parameters=params)
     signature_method = oauth2.SignatureMethod_HMAC_SHA1()
     req.sign_request(signature_method, consumer, None)
     return req
-
 
 request = build_request(url)
 print urllib2.urlopen(request.to_url()).readlines()
