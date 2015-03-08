@@ -41,5 +41,5 @@ def build_request(url, method='GET'):
     req.sign_request(signature_method, consumer, None)
     return req
 
-request = build_request(url)
-print urllib2.urlopen(request.to_url()).readlines()
+    request = build_request(url)
+    print urllib2.urlopen(request.to_url()).readlines()
