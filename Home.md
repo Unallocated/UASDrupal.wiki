@@ -1,5 +1,8 @@
 Welcome to the UASDrupal wiki!
 
+### Documents ###
+
+* [Services Endpoints](wiki/Services-Endpoints)
 ### Requirements ###
 ##### Planning #####
 * [Navigation Architecture](wiki/Navigation-Architecture)
