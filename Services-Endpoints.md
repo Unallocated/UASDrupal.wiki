@@ -53,7 +53,7 @@ try {
 }
 ```
 
-### Pyhton
+### Python
 
 ```
     params = {
