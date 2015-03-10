@@ -1,4 +1,4 @@
-#SERVICES ENDPOINTS
+# Services Endpoints
 
 The following Services have endpoints than be accessed and utilized by the end user. These endpoints and their purposes are as follows:
 
