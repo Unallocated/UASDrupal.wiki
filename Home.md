@@ -20,3 +20,6 @@ Welcome to the UASDrupal wiki!
 
 ##### Support Files #####
 Boiler Plate Wireframe - Pencil template [header-footer-template.ep](https://docs.google.com/file/d/0B7FsmS1RrTKESzVHRlBIMnFialE/edit?usp=sharing)
+
+##### Content #####
+This is where content related stuff will go
