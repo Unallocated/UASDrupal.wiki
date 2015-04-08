@@ -22,7 +22,7 @@ Description of Analog Gaming Sunday.
 ### [Events - Arduino Night](http://www.unallocatedspace.org/uas/arduino-night/) ###
 Description of Arduino Night.
 
-### [Events - HAM Radio Night](http://www.unallocatedspace.org/uas/ham-radio-night/) ### 
+### [Events - HAM Radio Night](http://www.unallocatedspace.org/uas/ham-radio-night/) ###
 Description of HAM Radio Night.
 
 ### [Events - LAN Party](http://www.unallocatedspace.org/uas/lan-party/) ###
