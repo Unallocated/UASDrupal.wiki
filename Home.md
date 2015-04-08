@@ -23,3 +23,4 @@ Boiler Plate Wireframe - Pencil template [header-footer-template.ep](https://doc
 
 ##### Content #####
 * [Old Site Content](wiki/Old-Site-Content)
+* [Proposed New Content](wiki/Proposed-New-Content)
